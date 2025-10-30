@@ -1,0 +1,75 @@
+body{
+  background-color: rgb(219, 224, 228);
+  text-align: center;
+}
+.App{
+  background-color: aquamarine;
+  border-radius: 15px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.2);
+  padding: 10px,20px;
+  transition: transform 0.2s;
+  width: 500px;
+  text-align: center;
+  margin: auto;
+  margin-top: 20px;
+}
+h1{
+  font-size: x-large;
+  color: rgb(5, 170, 13);
+  text-align: center;
+}
+fieldset{
+  border: none;
+}
+input{
+  display: block;
+  width: 100%;
+  padding: 10px;
+   box-sizing: border-box;
+   border: 1px solid #9e0b0b;
+   border-radius: 5px;
+   font-size: 13px;
+}
+input[type="radio"],
+input[type="checkbox"]{
+  display: inline;
+  width: 10px;
+}
+select{
+  display: block;
+  width: 100px; ;
+  margin-bottom: 15px; 
+  padding: 10px ;
+  box-sizing: border-box ;
+  border: 1px solid #a71f5e;
+  border-radius: 5px;
+}
+
+label {
+  font-size: 15px;
+  display: block;
+  width: 100%;
+  margin-top: 8px;
+  margin-bottom: 5px;
+  text-align: left;
+  color: #180d11;
+  font-weight: bold;
+}
+
+button {
+  padding: 10px;
+  border-radius: 10px;
+  margin: 15px;
+  border: none;
+  color: rgba(41, 15, 15, 0.651);
+  cursor: pointer;
+  background-color: #10c4b5;
+  width: 40%;
+  font-size: 16px;
+}
+textarea {
+  resize: none;
+  width: 98%;
+  min-height: 100px;
+  max-height: 150px;
+}
